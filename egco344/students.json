@@ -1,0 +1,8 @@
+[
+  {"id": "E001", "name": "Amina Khan", "department": "Computer Engineering", "gpa": 3.75},
+  {"id": "E002", "name": "Somchai Prasert", "department": "Electrical Engineering", "gpa": 3.42},
+  {"id": "E003", "name": "Nattapong Chai", "department": "Mechanical Engineering", "gpa": 3.20},
+  {"id": "E004", "name": "Siriwan Phan", "department": "Civil Engineering", "gpa": 3.60},
+  {"id": "E005", "name": "Patarawan Lee", "department": "Computer Engineering", "gpa": 3.88},
+  {"id": "E006", "name": "John Doe", "department": "Electrical Engineering", "gpa": 2.95}
+]
